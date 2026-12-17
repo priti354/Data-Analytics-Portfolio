@@ -1,0 +1,7 @@
+Student_ID,Name,Math,Science,English,Total,Average,Grade
+101,Rahul,85.0,90,78.0,253.0,84.33,B
+102,Priya,92.0,88,95.0,275.0,91.67,A
+103,Amit,45.0,50,0.0,95.0,31.67,Fail
+104,Sneha,76.0,82,80.0,238.0,79.33,B
+105,Vikas,0.0,60,65.0,125.0,41.67,Fail
+106,Neha,88.0,91,89.0,268.0,89.33,A
